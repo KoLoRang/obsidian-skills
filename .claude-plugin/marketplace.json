@@ -1,15 +1,40 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "obsidian-skills",
+  "description": "Claude Skills for creating and editing Obsidian vault files including Markdown, Bases, and Canvas",
   "owner": {
-    "name": "Steph Ango",
-    "url": "https://stephango.com/"
+    "name": "Steph Ango"
   },
   "plugins": [
     {
-      "name": "obsidian",
-      "source": "./",
-      "description": "Claude Skills for Obsidian",
-      "version": "1.0.0"
+      "name": "obsidian-markdown",
+      "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax",
+      "version": "1.0.0",
+      "author": {
+        "name": "Steph Ango"
+      },
+      "source": "./skills/obsidian-markdown",
+      "category": "productivity"
+    },
+    {
+      "name": "obsidian-bases",
+      "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries",
+      "version": "1.0.0",
+      "author": {
+        "name": "Steph Ango"
+      },
+      "source": "./skills/obsidian-bases",
+      "category": "productivity"
+    },
+    {
+      "name": "json-canvas",
+      "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections",
+      "version": "1.0.0",
+      "author": {
+        "name": "Steph Ango"
+      },
+      "source": "./skills/json-canvas",
+      "category": "productivity"
     }
   ]
 }
